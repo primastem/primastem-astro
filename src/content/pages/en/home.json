@@ -32,12 +32,6 @@
 		"countriesLine": "",
 		"logos": [
 			{
-				"image": "luxembourg",
-				"alt": "Ministry of Education Luxembourg",
-				"caption": "IFEN, Institut de formation de l’Éducation nationale",
-				"link": "https://ssl.education.lu/ifen/"
-			},
-			{
 				"image": "terra",
 				"imageDark": "terraWhite",
 				"alt": "Terra Numerica",
